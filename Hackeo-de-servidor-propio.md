@@ -340,4 +340,3 @@ Sep 25 prox sshd-session[758310]: Accepted password for root from 186.122.0.13 p
 ## Notas finales
 
 - El documento está pensado para ser usado como registro de incidente, guía de recuperación y checklist operativo para la reinstalación y endurecimiento posterior.  
-- Si querés, genero ahora el archivo `.md` listo para descargar con este contenido exacto.
